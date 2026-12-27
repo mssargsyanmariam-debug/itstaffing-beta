@@ -9,7 +9,7 @@
 <meta name="claude:search" content="Beta website of ITStaffing.io, a B2B marketplace where technology companies find and share IT talents. White and light grey design with blue accents. The homepage explains smart matching, staff sharing, pilot results, pricing and the team. A clickable platform with sample data covers machine search, applications, a working board and chat.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=MuseoModerno:wght@600&family=Outfit:wght@600&display=swap">
-<link rel="stylesheet" href="styles.css?v=5">
+<link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body>
 
@@ -27,7 +27,7 @@
         <h1>Find <span id="swap" class="blue">IT Talents</span><br>using machine search</h1>
         <p>Our platform helps you not only find the right specialists but also offer your company's talents to others. All agreements are made directly between companies, with no commissions or interference on our part.</p>
         <p class="row"><a class="btn black" href="#register">+ Register company</a><a class="btn ghost" href="#board">View the platform</a></p>
-        <div class="reg"><img src="img/t-1.jpg" alt=""><img src="img/t-2.jpg" alt=""><img src="img/t-3.jpg" alt=""><span>200+ registered companies</span></div>
+        <div class="reg"><img src="img/t-1.jpg" alt=""><img src="img/t-2.jpg" alt=""><img src="img/t-3.jpg" alt=""><span>200+ companies registered. In testing, not launched yet.</span></div>
       </div>
     </div>
     <div class="hpic">
@@ -57,13 +57,36 @@
   </section>
 
   <section class="soft" id="innovation"><div class="wrap">
-    <h2 class="cen">Our innovation: companies share developers</h2>
-    <p class="cen lead mid4">One company has a senior developer with free time. Another needs exactly that skill.</p>
-    <div class="sharing">
-      <div class="co1"><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M14 70V16h32v54M46 34h20v36M6 70h68M23 27h4M33 27h4M23 39h4M33 39h4M23 51h4M33 51h4M54 45h4M54 56h4"/></svg><b>Company A</b><span>Earns from free capacity</span></div>
-      <div class="dev"><img src="img/p-simon.jpg" alt=""><b>Senior developer</b><span>Stays employed at Company A</span></div>
-      <div class="co1"><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M14 70V16h32v54M46 34h20v36M6 70h68M23 27h4M33 27h4M23 39h4M33 39h4M23 51h4M33 51h4M54 45h4M54 56h4"/></svg><b>Company B</b><span>Gets senior skills without hiring</span></div>
+    <h2 class="cen">Our innovation: smart matching + sharing</h2>
+    <p class="cen lead mid4">Companies share their senior developers, and smart matching finds the right one by context, not by keywords.</p>
+    <div class="inno">
+      <div class="ibox">
+        <h3>Smart matching</h3>
+        <p class="ask">Project: <b>C++ for a trading system</b></p>
+        <div class="vs">
+          <div><h4>Keyword search</h4><ul><li class="miss"><img src="img/p-arman.jpg" alt=""><span><b>C++</b>Trading systems</span><em>Match</em></li><li class="miss"><img src="img/p-keiren.jpg" alt=""><span><b>C++</b>Game graphics</span><em>Match</em></li></ul><p>Both look the same</p></div>
+          <div class="ours"><h4>ITStaffing.io</h4><ul><li class="hit"><img src="img/p-arman.jpg" alt=""><span><b>C++</b>Trading systems</span><em>91%</em></li><li class="miss"><img src="img/p-keiren.jpg" alt=""><span><b>C++</b>Game graphics</span><em>34%</em></li></ul><p>The right one stands out</p></div>
+        </div>
+      </div>
+      <div class="ibox">
+        <h3>Sharing</h3>
+        <p class="ask">A senior developer has free time</p>
+        <div class="sharing">
+          <div class="co1"><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M14 70V16h32v54M46 34h20v36M6 70h68M23 27h4M33 27h4M23 39h4M33 39h4M23 51h4M33 51h4M54 45h4M54 56h4"/></svg><b>Company A</b><span>Earns from free capacity</span></div>
+          <div class="dev"><img src="img/p-simon.jpg" alt=""><b>Developer</b><span>Stays employed at Company A</span></div>
+          <div class="co1"><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M14 70V16h32v54M46 34h20v36M6 70h68M23 27h4M33 27h4M23 39h4M33 39h4M23 51h4M33 51h4M54 45h4M54 56h4"/></svg><b>Company B</b><span>Gets senior skills without hiring</span></div>
+        </div>
+      </div>
     </div>
+    <h3 class="mid3" id="compare">Nobody we compared combines both</h3>
+    <div class="scroll"><table class="cmp usp"><thead><tr><th></th><th>ITStaffing<wbr>.io</th><th>Bench-sharing platforms<small>Benchy.it, BenchBee, Unbench</small></th><th>Freelance platforms<small>Upwork, Toptal</small></th><th>Agencies</th></tr></thead><tbody>
+      <tr><th>Companies share developers<small>Company to company</small></th><td><svg class="yes" viewBox="0 0 24 24" role="img" aria-label="Yes"><circle cx="12" cy="12" r="11"/><path d="m7 12.5 3.5 3.5L17 9"/></svg></td><td><svg class="yes" viewBox="0 0 24 24" role="img" aria-label="Yes"><circle cx="12" cy="12" r="11"/><path d="m7 12.5 3.5 3.5L17 9"/></svg></td><td><svg class="no" viewBox="0 0 24 24" role="img" aria-label="Not found"><path d="M6 12h12"/></svg></td><td><svg class="no" viewBox="0 0 24 24" role="img" aria-label="Not found"><path d="M6 12h12"/></svg></td></tr>
+      <tr><th>Matching by context<small>Meaning, not keywords</small></th><td><svg class="yes" viewBox="0 0 24 24" role="img" aria-label="Yes"><circle cx="12" cy="12" r="11"/><path d="m7 12.5 3.5 3.5L17 9"/></svg></td><td><svg class="no" viewBox="0 0 24 24" role="img" aria-label="Not found"><path d="M6 12h12"/></svg></td><td><svg class="no" viewBox="0 0 24 24" role="img" aria-label="Not found"><path d="M6 12h12"/></svg></td><td><svg class="no" viewBox="0 0 24 24" role="img" aria-label="Not found"><path d="M6 12h12"/></svg></td></tr>
+      <tr><th>Trained on own interviews<small>1,000+ interviews</small></th><td><svg class="yes" viewBox="0 0 24 24" role="img" aria-label="Yes"><circle cx="12" cy="12" r="11"/><path d="m7 12.5 3.5 3.5L17 9"/></svg></td><td><svg class="no" viewBox="0 0 24 24" role="img" aria-label="Not found"><path d="M6 12h12"/></svg></td><td><svg class="no" viewBox="0 0 24 24" role="img" aria-label="Not found"><path d="M6 12h12"/></svg></td><td><svg class="no" viewBox="0 0 24 24" role="img" aria-label="Not found"><path d="M6 12h12"/></svg></td></tr>
+      <tr><th>AI interview report<small>In testing</small></th><td><svg class="yes" viewBox="0 0 24 24" role="img" aria-label="Yes"><circle cx="12" cy="12" r="11"/><path d="m7 12.5 3.5 3.5L17 9"/></svg></td><td><svg class="no" viewBox="0 0 24 24" role="img" aria-label="Not found"><path d="M6 12h12"/></svg></td><td><svg class="no" viewBox="0 0 24 24" role="img" aria-label="Not found"><path d="M6 12h12"/></svg></td><td><svg class="no" viewBox="0 0 24 24" role="img" aria-label="Not found"><path d="M6 12h12"/></svg></td></tr>
+      <tr><th>German and EU legal focus<small>Including the AÜG</small></th><td><svg class="yes" viewBox="0 0 24 24" role="img" aria-label="Yes"><circle cx="12" cy="12" r="11"/><path d="m7 12.5 3.5 3.5L17 9"/></svg></td><td><svg class="no" viewBox="0 0 24 24" role="img" aria-label="Not found"><path d="M6 12h12"/></svg></td><td><svg class="no" viewBox="0 0 24 24" role="img" aria-label="Not found"><path d="M6 12h12"/></svg></td><td><svg class="yes" viewBox="0 0 24 24" role="img" aria-label="Yes"><circle cx="12" cy="12" r="11"/><path d="m7 12.5 3.5 3.5L17 9"/></svg></td></tr>
+    </tbody></table></div>
+    <p class="note cen">Our own comparison for the business plan, July 2026, based on public information about Benchy.it, BenchBee, Unbench, Upwork and Toptal. A dash means we found no public evidence of the feature.</p>
   </div></section>
 
   <section class="wrap duo" id="features">
@@ -96,16 +119,23 @@
       <li><div class="pic2"><svg class="ln" viewBox="0 0 60 60" aria-hidden="true"><rect x="8" y="5" width="44" height="50" rx="6"/><circle cx="30" cy="21" r="7"/><path d="M18 38c1-7 6-9 12-9s11 2 12 9M18 46h24"/></svg></div><b>Talent profile</b><span>Real experience, not keywords</span></li>
       <li><div class="pic2"><svg class="ln" viewBox="0 0 60 60" aria-hidden="true"><circle cx="28" cy="32" r="21"/><circle cx="28" cy="32" r="12"/><circle cx="28" cy="32" r="3"/><path d="M28 32 48 12M44 8v8h8l5-5h-7V3z"/></svg></div><b>Your project</b><span>What you need</span></li>
       <li class="big"><div class="pic2"><svg viewBox="0 0 230 120" role="img" aria-label="Candidates around your project; the closest ones are the best match"><circle cx="122" cy="62" r="40" fill="none" stroke="#5d626b" stroke-width="1.5" stroke-dasharray="6 5"/><circle cx="122" cy="62" r="8" fill="#2e9b2e"/><circle cx="104" cy="48" r="6" fill="#2f80ed"/><circle cx="136" cy="80" r="6" fill="#2f80ed"/><circle cx="22" cy="30" r="5" fill="#2f80ed"/><circle cx="44" cy="22" r="5" fill="#2f80ed"/><circle cx="16" cy="58" r="5" fill="#2f80ed"/><circle cx="40" cy="50" r="5" fill="#2f80ed"/><circle cx="62" cy="40" r="5" fill="#2f80ed"/><circle cx="30" cy="82" r="5" fill="#2f80ed"/><circle cx="56" cy="76" r="5" fill="#2f80ed"/><circle cx="80" cy="60" r="5" fill="#2f80ed"/><circle cx="186" cy="28" r="5" fill="#e25555"/><circle cx="204" cy="46" r="5" fill="#e25555"/><circle cx="180" cy="56" r="5" fill="#e25555"/><circle cx="214" cy="72" r="5" fill="#e25555"/><circle cx="190" cy="88" r="5" fill="#e25555"/><circle cx="206" cy="104" r="5" fill="#e25555"/></svg><strong>91%</strong></div><b>Smart match</b><span>Best fit first. Ranking cannot be bought.</span></li>
-      <li><div class="pic2"><svg class="ln wv" viewBox="0 0 125 60" aria-hidden="true"><path d="M8 26.0v8"/><path d="M17 22.0v16"/><path d="M26 16.0v28"/><path d="M35 8.0v44"/><path d="M44 19.0v22"/><path d="M53 12.0v36"/><path d="M62 4.0v52"/><path d="M71 15.0v30"/><path d="M80 10.0v40"/><path d="M89 21.0v18"/><path d="M98 17.0v26"/><path d="M107 24.0v12"/><path d="M116 26.0v8"/></svg></div><b>AI interview report</b><span>Coming soon</span></li>
+      <li><div class="pic2"><svg class="ln wv" viewBox="0 0 125 60" aria-hidden="true"><path d="M8 26.0v8"/><path d="M17 22.0v16"/><path d="M26 16.0v28"/><path d="M35 8.0v44"/><path d="M44 19.0v22"/><path d="M53 12.0v36"/><path d="M62 4.0v52"/><path d="M71 15.0v30"/><path d="M80 10.0v40"/><path d="M89 21.0v18"/><path d="M98 17.0v26"/><path d="M107 24.0v12"/><path d="M116 26.0v8"/></svg></div><b>AI interview report</b><span>Takes notes, in testing</span></li>
     </ol>
     <p class="cen base">Trained on <b>1,000+</b> real interviews across LATAM and EMEA.</p>
     <details class="figure"><summary>See the full diagram</summary><img src="img/smart-matching.jpg" alt="Diagram of Contextual Semantic Matching: data ingestion, candidate profile, role intent, semantic matching with a final score of 91 percent, and interview analysis" loading="lazy"></details>
   </section>
 
   <section class="soft" id="pilot"><div class="wrap">
-    <h2>Results from our two-year pilot</h2>
-    <p class="lead">What changed compared with the traditional approach.</p>
-    <div class="scroll"><table class="cmp"><thead><tr><th>Metric</th><th>Traditional approach</th><th>In our pilot with ITStaffing.io</th></tr></thead><tbody id="pilotRows"></tbody></table></div>
+    <h2>Tested with companies, before launch</h2>
+    <p class="lead">Companies registered on our prototype and tried it with us to see how it works. It has not launched yet, and there are no paid projects.</p>
+    <dl class="stats proof">
+      <div><dt>200+</dt><dd>companies registered</dd></div>
+      <div><dt>1,000+</dt><dd>HR and technical interviews across LATAM and EMEA</dd></div>
+      <div><dt>2 years</dt><dd>of pilot, 2024 to 2026</dd></div>
+      <div><dt>40 → 80%+</dt><dd>match accuracy with smart matching</dd></div>
+    </dl>
+    <div class="scroll"><table class="cmp"><thead><tr><th>Metric</th><th>Traditional approach</th><th>In our pilot</th></tr></thead><tbody id="pilotRows"></tbody></table></div>
+    <p class="note how"><b>How we measured it:</b> companies checked the match percentage of the developers we suggested, and we took notes during the interviews. The 72 hours run from the request to the first match.</p>
     <h3 class="mid3">Safe cooperation between companies</h3>
     <dl class="rules">
       <div><dt>Company to company</dt><dd>You work with a partner company, not an individual freelancer.</dd></div>
@@ -113,6 +143,7 @@
       <div><dt>Less paperwork</dt><dd>Taxes and social security stay with the talent's employer.</dd></div>
       <div><dt>Data protection</dt><dd>Built with GDPR in mind. No video recordings are stored.</dd></div>
     </dl>
+    <p class="law">In Germany, sharing developers falls under the Employee Leasing Act (AÜG), and we are preparing our contracts to follow it.</p>
   </div></section>
 
   <section class="wrap" id="voices">
@@ -127,12 +158,13 @@
 
   <section class="wrap duo" id="pricing">
     <div><p class="ghostw" aria-hidden="true">Pricing</p><h2>One flat subscription</h2><p>Continuous access to smart matching and the staff-sharing marketplace. There is no commission per hire, whether you share one talent or hire five.</p></div>
-    <div class="price"><p><strong>€149</strong> per month</p><ul class="ticks"><li>Post projects and list your talents</li><li>Machine search with match percentages</li><li>Applications, offers and dedicated chats</li><li>Roles for admins, recruiters and sales managers</li></ul><a class="btn" href="#register">+ Sign up</a></div>
+    <div class="price"><p><strong>€149</strong> per month<small>Planned price after launch</small></p><ul class="ticks"><li>Post projects and list your talents</li><li>Machine search with match percentages</li><li>Applications, offers and dedicated chats</li><li>Roles for admins, recruiters and sales managers</li></ul><a class="btn" href="#register">+ Sign up</a></div>
   </section>
 
   <section class="wrap" id="team">
     <h2>Our team</h2>
     <div class="team" id="teamGrid"></div>
+    <div class="uni"><p>Developed with support from</p><a href="https://www.uni-leipzig.de/en">Leipzig University</a><a href="https://www.uni-leipzig.de/en/transfer/applying-knowledge/start-up-initiative-smile">SMILE start-up initiative</a></div>
   </section>
 
   <section class="wrap last"><div class="banner">
@@ -176,7 +208,7 @@
 </div>
 <div id="toast" role="status" aria-live="polite"></div>
 
-<script src="data.js?v=5"></script>
-<script src="app.js?v=5"></script>
+<script src="data.js?v=6"></script>
+<script src="app.js?v=6"></script>
 </body>
 </html>

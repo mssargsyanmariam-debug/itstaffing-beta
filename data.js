@@ -78,9 +78,9 @@ const BEST = {
 TALENTS.forEach(t => { t.native = NATIVE[t.country]; t.best = BEST[t.id]; });
 
 const TEAM = [
-  ['mariam-sargsyan', 'Mariam Sargsyan', 'CEO, Business Development', 'Over six years in international B2B sales. MBA student at Leipzig University.'],
+  ['mariam-sargsyan', 'Mariam Sargsyan', 'CEO, Business Development', 'Over six years in international B2B sales. MBA at Leipzig University, graduating in February 2027.'],
   ['mariam-asatryan', 'Mariam Asatryan', 'COO, Product Strategy', 'Over eight years leading technical teams. Directed the 1,000-interview pilot.'],
-  ['robert-metz', 'Robert Metz', 'Project Manager, Germany', 'Looks after German clients, AÜG and GDPR. MBA student at the University of Hamburg.'],
+  ['robert-metz', 'Robert Metz', 'Project Manager, Germany', 'Looks after German clients, AÜG and GDPR. MBA at the University of Hamburg, graduating in February 2027.'],
   ['melkon-hovhannisyan', 'Melkon Hovhannisyan', 'CTO', 'WorldSkills champion in Web Technologies. Builds the matching engine.'],
   ['hrachya-yeghiazaryan', 'Hrachya Yeghiazaryan', 'Digital Product and UX', 'Founder and product designer. First investor in the pilot.'],
   ['utz-dornberger', 'Prof. Dr. Utz Dornberger', 'Mentor, Leipzig University', 'Director of the SEPT Competence Center and the SMILE start-up initiative.'],
