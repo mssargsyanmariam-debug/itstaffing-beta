@@ -278,15 +278,6 @@ still($('#heroCard'), card(talent0('ani')));
 still($('#shotTalents'), `<div class="panel"><h3>Machine Search</h3><div class="msearch"><span class="fake">${esc(vac('devops').title)}</span><span class="cpu">${icon('cpu')}</span></div></div><div class="cards">${show('ani', vac('devops'))}${show('camille', vac('devops')).replace('card tal', 'card tal open')}</div>`);
 still($('#shotProject'), `<div class="panel"><h3>Machine Search</h3><div class="msearch"><span class="fake">${face(talent0('selin'), 'av')}Karmina S., DevOps Engineering</span><span class="cpu">${icon('cpu')}</span></div></div>${projCard(vac('devops'), match(talent0('selin'), vac('devops')))}`);
 $('#feat').innerHTML = FEATURES.map(([i, t, d]) => `<div>${icon(i)}<h3>${t}</h3><p>${d}</p></div>`).join('');
-$('#diff').innerHTML = DIFF.map(([i, t, d]) => `<div>${icon(i)}<b>${t}</b><p>${d}</p></div>`).join('');
-const li = a => `<ul>${a.map(x => `<li>${x}</li>`).join('')}</ul>`, bar = (l, v, bad) => `<div class="meter${bad ? ' bad' : ''}"><span>${l}</span><b>${bad ? '−' : ''}${v}%</b><i style="--w:${v}%"></i></div>`;
-$('#flow').innerHTML = [
-  ['Data ingestion', '<p>Candidate data from several sources.</p><b>LinkedIn</b><p>Experience, skills, roles, achievements</p><b>GitHub</b><p>Repositories, code, contributions</p><b>Normalisation</b>' + li(['“cpp” becomes “C++”', 'Responsibilities and outcomes', 'How a skill was used'])],
-  ['Candidate canonical profile', '<p>Keywords become context-rich signals. Example: senior C++ developer.</p>' + li(['Concurrency, memory management', 'Low-latency patterns', 'System design', 'Event-driven architecture', 'Domain evidence such as FinTech', 'Technical recency'])],
-  ['Role intent specification', '<p>Company requirements as structured intent.</p><b>Domain</b><p>Low-latency financial systems</p><b>Architecture</b><p>Event-driven, streaming</p><b>Seniority</b><p>Ownership, system design depth</p><b>Must-haves</b><p>C++, Linux, Kafka, PostgreSQL</p><b>Nice-to-haves</b><p>gRPC, AWS, Kubernetes</p>'],
-  ['Contextual Semantic Matching', '<p>Semantic retrieval finds candidates by meaning. Evidence-based reranking puts them in order.</p>' + bar('Domain fit', 95) + bar('Evidence density', 90) + bar('Technical recency', 85) + bar('Seniority confidence', 88) + bar('Penalties', 12, 1) + '<div class="final">Final CSM score<strong>91%</strong></div>'],
-  ['Interview and analytical assistant', '<p>AI-supported interview analysis in real time.</p><b>AI competency report</b>' + li(['Technical coverage', 'Correctness', 'Problem solving', 'Communication', 'Behavioral signals']) + '<b>Privacy by design</b><p>Volatile memory, no video recording</p><span class="tag">In development</span>'],
-].map(([t, h], i) => `<div><h3>${i + 1}. ${t}</h3><div>${h}</div></div>`).join('');
 $('#pilotRows').innerHTML = PILOT.map(r => `<tr><th>${r[0]}</th><td>${r[1]}</td><td><b>${r[2]}</b></td></tr>`).join('');
 if (!matchMedia('(prefers-reduced-motion:reduce)').matches) {
   const words = ['IT Talents', 'IT Projects'], el = $('#swap'); let w = 0;

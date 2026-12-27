@@ -86,7 +86,7 @@ const TEAM = [
   ['utz-dornberger', 'Prof. Dr. Utz Dornberger', 'Mentor, Leipzig University', 'Director of the SEPT Competence Center and the SMILE start-up initiative.'],
 ];
 
-// Homepage: the platform in brief, and the matching model from the business plan (figure 1).
+// Homepage: the platform in brief.
 const FEATURES = [
   ['team', 'Team management', 'Add, organise and reallocate your team with ease.'],
   ['cpu', 'Smart matching', 'Find projects or talents with percentage-based recommendations.'],
@@ -94,12 +94,5 @@ const FEATURES = [
   ['bank', 'Dual marketplace', 'Searching for projects or talents, you find everything in one place.'],
   ['chat', 'Working board', 'Track received, sent and rejected bids in one view.'],
   ['check', 'Roles for your staff', 'Separate areas for admins, recruiters and sales managers.'],
-];
-const DIFF = [
-  ['ps', 'Not a search engine', 'We go beyond keywords to understand context and intent.'],
-  ['bars', 'Meritocratic and neutral', 'Ranking cannot be bought. Best technical fit, always.'],
-  ['team', 'B2B staff-sharing model', 'Developers remain employed by partner companies.'],
-  ['lock', 'Accountability at corporate level', 'The partner company answers for quality and delivery.'],
-  ['pin', 'Global reach', '200+ registered companies.'],
 ];
 TALENTS.sort((a, b) => !!b.photo - !!a.photo); // people with a photo first
