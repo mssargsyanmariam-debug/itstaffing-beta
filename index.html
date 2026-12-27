@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ITStaffing.io beta</title>
+<meta name="description" content="B2B marketplace for technology companies. Find IT talents and IT projects using machine search.">
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Beta website of ITStaffing.io, a B2B marketplace where technology companies find and share IT talents. White and light grey design with blue accents. The homepage explains smart matching, staff sharing, pilot results, pricing and the team. A clickable platform with sample data covers machine search, applications, a working board and chat.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=MuseoModerno:wght@600&family=Outfit:wght@600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="home">
+  <header class="top"><div class="bar wrap">
+    <a class="logo" href="#home"><span>IT</span> staffing<sup>Beta</sup></a>
+    <nav aria-label="Main"><a href="#home" class="on">Home</a><a href="#features">Features</a><a href="#model">How it works</a><a href="#pilot">Results</a><a href="#pricing">Pricing</a><a href="#team">About</a></nav>
+    <a class="btn grey sm" href="#board"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a4 4 0 1 0 0 8 4 4 0 0 0 0-8M5 20c0-4 3-6 7-6s7 2 7 6z"/></svg>Sign in</a>
+    <a class="btn sm" href="#register">+ Sign up</a>
+  </div></header>
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="htext">
+        <h1>Find <span id="swap" class="blue">IT Talents</span><br>using machine search</h1>
+        <p>Our platform helps you not only find the right specialists but also offer your company's talents to others. All agreements are made directly between companies, with no commissions or interference on our part.</p>
+        <p class="row"><a class="btn black" href="#register">+ Register company</a><a class="btn ghost" href="#board">View the platform</a></p>
+        <div class="reg"><img src="img/t-1.jpg" alt=""><img src="img/t-2.jpg" alt=""><img src="img/t-3.jpg" alt=""><span>200+ registered companies</span></div>
+      </div>
+    </div>
+    <div class="hpic">
+      <img src="img/hero.jpg" alt="Smiling man in a blue shirt working on a laptop">
+      <span class="who1 fl"><img src="img/p-karmina.jpg" alt="">Karmina Stone<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v13h-8l-4 4v-4H3z"/></svg></span>
+      <span class="who2 fl"><img src="img/p-anna.jpg" alt="">Anna Smith<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v13h-8l-4 4v-4H3z"/></svg></span>
+      <div class="mini1 fl" id="heroCard"></div>
+      <blockquote class="fl">Years of experience in staff augmentation revealed a clear market need for this product.<cite>Mariam Asatryan, COO</cite></blockquote>
+    </div>
+  </section>
+
+  <section class="wrap three" aria-label="Benefits">
+    <div><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 34V22h7v12zM16 34V14h7v20zM27 34V5h7v29z"/></svg><p><b>Take your IT business to the next level</b>No commissions or hidden fees</p></div>
+    <div><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M24 8a7 7 0 1 0 0 14 7 7 0 0 0 0-14M11 34c0-6 5-9 13-9s13 3 13 9zM8 12v10M3 17h10"/></svg><p><b>Don't leave your talents idle</b>Add your talents and send applications</p></div>
+    <div><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 5h25v26H6zM11 12h15M11 18h15M11 24h8M31 25a6 6 0 1 0 0 12 6 6 0 0 0 0-12M31 28v6M28 31h6"/></svg><p><b>Find new talents for your company</b>Add a project and accept applications</p></div>
+  </section>
+
+  <section class="wrap duo" id="features">
+    <div class="shot" id="shotTalents"></div>
+    <div><p class="ghostw" aria-hidden="true">For Projects</p><h2><span class="blue">Find talents</span> for your project</h2>
+      <p>Create a project and smart matching instantly identifies the best-fit candidates, with a score that shows how closely their skills and experience match your requirements. The more specific your description, the more accurate the match.</p>
+      <ul class="ticks"><li>See the percentage for skills, language, experience and level</li><li>Send a request and offer your own rate, or leave it to be discussed</li><li>Save talents to your favourites for later</li></ul>
+      <a class="btn black" href="#talents">Find talents</a></div>
+  </section>
+
+  <section class="wrap duo flip">
+    <div><p class="ghostw" aria-hidden="true">For Talents</p><h2><span class="blue">Find projects</span> for your talents</h2>
+      <p>List the team members you have available for outstaffing and get paid by companies that need their skills. Add every key skill with years of experience, and the platform suggests the most suitable projects.</p>
+      <ul class="ticks"><li>Apply with one or several talents at once</li><li>Hide a photo or a whole profile whenever you need to</li><li>Your talents stay employed by your company</li></ul>
+      <a class="btn black" href="#projects">Find projects</a></div>
+    <div class="shot" id="shotProject"></div>
+  </section>
+
+  <section class="soft" id="about"><div class="wrap">
+    <p class="over2">Want to know more?</p>
+    <h2>Brief description about the platform</h2>
+    <p class="lead">ITStaffing.io is a B2B marketplace for technology companies. Whether you want to hire skilled developers from a partner company or offer your own talents for outstaffing, you find everything in one place.</p>
+    <div class="feat" id="feat"></div>
+  </div></section>
+
+  <section class="wrap" id="model">
+    <h2>How smart matching works</h2>
+    <p class="lead">Contextual Semantic Matching (CSM) compares the meaning of a role with a developer's real experience, not the words in a CV.</p>
+    <div class="flow" id="flow"></div>
+    <div class="chain">
+      <div><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M7 9c0-6 26-6 26 0v22c0 6-26 6-26 0zM7 9c0 6 26 6 26 0M7 20c0 6 26 6 26 0"/></svg><p><b>Our proprietary asset</b>Built on 1,000+ real, multi-stage interviews (HR and technical) across LATAM and EMEA over two years.</p></div>
+      <div><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 6a6 6 0 1 0 0 12 6 6 0 0 0 0-12M9 33c0-7 4-11 11-11s11 4 11 11zM7 12a4 4 0 1 0 0 8M33 12a4 4 0 1 1 0 8"/></svg><p><b>Curated, pre-validated pool of high-tier talent</b>Presented to recruiters.</p></div>
+      <div><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 35h30M8 30v-6h5v6zM17 30V19h5v11zM26 30V13h5v17zM6 17 17 9l6 3L34 4M34 4h-7M34 4v7"/></svg><p><b>Outcomes</b>Faster hiring, better decisions, stronger teams.</p></div>
+    </div>
+    <h3 class="mid3">The ITStaffing.io difference</h3>
+    <div class="diff" id="diff"></div>
+  </section>
+
+  <section class="soft" id="pilot"><div class="wrap">
+    <h2>Results from our two-year pilot</h2>
+    <p class="lead">What changed compared with the traditional approach.</p>
+    <div class="scroll"><table class="cmp"><thead><tr><th>Metric</th><th>Traditional approach</th><th>In our pilot with ITStaffing.io</th></tr></thead><tbody id="pilotRows"></tbody></table></div>
+    <h3 class="mid3">Built for German and EU rules</h3>
+    <dl class="rules">
+      <div><dt>18 months</dt><dd>The longest a person can work for the same company in one stretch, unless a collective agreement says otherwise (AÜG).</dd></div>
+      <div><dt>Permit</dt><dd>Companies that lend employees as part of their business need one. Some occasional lending is exempt.</dd></div>
+      <div><dt>Equal conditions</dt><dd>Shared talents get the same essential working conditions, including pay, as comparable staff.</dd></div>
+      <div><dt>GDPR</dt><dd>Interview audio is processed in volatile memory, and no video is recorded.</dd></div>
+    </dl>
+    <p class="note">General information, not legal advice.</p>
+  </div></section>
+
+  <section class="wrap duo" id="pricing">
+    <div><p class="ghostw" aria-hidden="true">Pricing</p><h2>One flat subscription</h2><p>Continuous access to smart matching and the staff-sharing marketplace. There is no commission per hire, whether you share one talent or hire five.</p></div>
+    <div class="price"><p><strong>€149</strong> per month</p><ul class="ticks"><li>Post projects and list your talents</li><li>Machine search with match percentages</li><li>Applications, offers and dedicated chats</li><li>Roles for admins, recruiters and sales managers</li></ul><a class="btn" href="#register">+ Sign up</a></div>
+  </section>
+
+  <section class="soft" id="updates"><div class="wrap">
+    <h2>Upcoming updates</h2>
+    <dl class="rules u"><div><dt>Interview scheduling</dt><dd>Integration with Google and Microsoft calendars and guidance through every step.</dd></div><div><dt>AI interview assistant</dt><dd>A competency report on technical coverage, correctness, problem solving and communication.</dd></div><div><dt>Contract signing</dt><dd>Sign agreements between both companies on the platform.</dd></div><div><dt>Invoicing</dt><dd>Create and send invoices for the hours worked.</dd></div></dl>
+  </div></section>
+
+  <section class="wrap" id="team">
+    <h2>Our team</h2>
+    <div class="team" id="teamGrid"></div>
+  </section>
+
+  <section class="wrap last"><div class="banner">
+    <div><h2>Cooperate with IT outstaffing companies in one place</h2><p>Manage your team of sales managers and recruiters, cover your needs for new talents, or offer your candidates for projects posted by other companies.</p><a class="btn black" href="#register">+ Register company</a></div>
+    <img src="img/people.jpg" alt="Six people sitting in a row with laptops, tablets and phones" loading="lazy">
+  </div></section>
+
+  <footer class="soft"><div class="wrap foot"><a class="logo" href="#home"><span>IT</span> staffing</a><nav aria-label="Footer"><a href="#features">Features</a><a href="#model">How it works</a><a href="#pilot">Results</a><a href="#pricing">Pricing</a><a href="#updates">Upcoming updates</a><a href="#team">About</a></nav><p>© 2026 ITstaffing.io. All rights reserved.</p></div></footer>
+</div>
+
+<div id="signup" hidden>
+  <div class="steps2">
+    <a class="logo" href="#home"><span>IT</span> staffing</a>
+    <div><i>1</i><div><h2>Register your company</h2><p>Fill out the fields about yourself and your company. Other companies see this information on your company page.</p></div></div>
+    <div><i>2</i><div><h2>Get approval</h2><p>After launch, our team will review each company before it gets access. Only verified companies will see requests and available talents. In this beta you go straight in.</p></div></div>
+  </div>
+  <form class="regform" data-form="register">
+    <h1>Register your company and get started</h1>
+    <div class="field"><label for="gFirst">First name</label><input id="gFirst" required maxlength="40" autocomplete="off"></div>
+    <div class="field"><label for="gLast">Last name</label><input id="gLast" required maxlength="40" autocomplete="off"></div>
+    <div class="field"><label for="gComp">Business name</label><input id="gComp" required maxlength="60" autocomplete="off"></div>
+    <div class="field"><label for="gCountry">Country</label><input id="gCountry" required maxlength="50" autocomplete="off"></div>
+    <div class="field"><label for="gYear">Year of foundation</label><input id="gYear" type="number" min="1800" max="2026" required></div>
+    <div class="field"><label for="gSum">Summary</label><textarea id="gSum" class="box2" rows="3" maxlength="300" placeholder="Enter brief description of your company"></textarea></div>
+    <button class="btn">Register company</button>
+    <p class="note">Test version: this is stored only in your browser. No account is created and nothing is sent.</p>
+    <a href="#home">Back to the website</a>
+  </form>
+</div>
+
+<div id="app" hidden>
+  <aside>
+    <a class="logo" href="#home"><span>IT</span> staffing<sup>Beta</sup></a>
+    <nav id="side" aria-label="Platform"></nav>
+    <div class="me" id="me"></div>
+  </aside>
+  <div class="main">
+    <main id="view" tabindex="-1"></main>
+    <p class="beta">Beta with sample data. Companies and people are invented, and nothing is sent to anyone. <button class="link" data-act="reset">Reset sample data</button></p>
+  </div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
