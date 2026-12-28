@@ -51,11 +51,11 @@ const STAFF = [
 ];
 
 const PILOT = [
-  ['Time to find qualified developers', '8–24 weeks', '≈72 hours (≈3 days)'],
+  ['Time to find qualified developers', '≈7.7 months on average', '≈72 hours (≈3 days)'],
   ['Candidate relevance', '≈40%', '>80%'],
   ['Legal document turnaround', '7–21 days', '<48 hours'],
   ['Developer availability view (delay)', '7–30 days', '≤1 day'],
-  ['Cost per acquisition (IT roles)', '€8,000–15,000', '<€150'],
+  ['Cost per hire via headhunter or agency', '€8,000–15,000', '€149 per month (flat)'],
 ];
 
 // More detail for the sample companies, projects and talents.
@@ -78,11 +78,11 @@ const BEST = {
 TALENTS.forEach(t => { t.native = NATIVE[t.country]; t.best = BEST[t.id]; });
 
 const TEAM = [
-  ['mariam-sargsyan', 'Mariam Sargsyan', 'CEO, Business Development', 'Over six years in international B2B sales. MBA at Leipzig University, graduating in February 2027.'],
-  ['mariam-asatryan', 'Mariam Asatryan', 'COO, Product Strategy', 'Over eight years leading technical teams. Directed the 1,000-interview pilot.'],
-  ['robert-metz', 'Robert Metz', 'Project Manager, Germany', 'Looks after German clients, AÜG and GDPR. MBA at the University of Hamburg, graduating in February 2027.'],
-  ['melkon-hovhannisyan', 'Melkon Hovhannisyan', 'CTO', 'WorldSkills champion in Web Technologies. Builds the matching engine.'],
-  ['hrachya-yeghiazaryan', 'Hrachya Yeghiazaryan', 'Digital Product and UX', 'Founder and product designer. First investor in the pilot.'],
+  ['mariam-sargsyan', 'Mariam Sargsyan', 'CEO, Business Development', 'Over six years in international B2B sales. MBA in Entrepreneurship and SMEs, Leipzig University.'],
+  ['mariam-asatryan', 'Mariam Asatryan', 'COO, Product Strategy', 'More than seven years leading technical teams and outsourcing. Directed the 1,000-interview pilot.'],
+  ['robert-metz', 'Robert Metz', 'Project Manager, Germany', 'Looks after German clients, AÜG and GDPR. MBA at the University of Hamburg, expected January 2027.'],
+  ['melkon-hovhannisyan', 'Melkon Hovhannisyan', 'CTO', 'WorldSkills champion in Web Technologies and AWS Certified Solutions Architect. Builds the matching engine.'],
+  ['hrachya-yeghiazaryan', 'Hrachya Yeghiazaryan', 'Digital Product and UX', 'Entrepreneur and product designer. Leads UX and provided the first investment for the pilot.'],
   ['utz-dornberger', 'Prof. Dr. Utz Dornberger', 'Mentor, Leipzig University', 'Director of the SEPT Competence Center and the SMILE start-up initiative.'],
 ];
 
