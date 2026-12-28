@@ -82,6 +82,7 @@ const TEAM = [
   ['mariam-asatryan', 'Mariam Asatryan', 'COO, Product Strategy', 'More than seven years leading technical teams and outsourcing. Directed the 1,000-interview pilot.'],
   ['robert-metz', 'Robert Metz', 'Project Manager, Germany', 'Looks after German clients, AÜG and GDPR. MBA at the University of Hamburg, expected January 2027.'],
   ['melkon-hovhannisyan', 'Melkon Hovhannisyan', 'CTO', 'WorldSkills champion in Web Technologies and AWS Certified Solutions Architect. Builds the matching engine.'],
+  ['hrachya-yeghiazaryan', 'Hrachya Yeghiazaryan', 'Digital Product and UX', 'Entrepreneur and product designer. Leads UX and provided the first investment for the pilot.'],
   ['utz-dornberger', 'Prof. Dr. Utz Dornberger', 'Mentor, Leipzig University', 'Director of the SEPT Competence Center and the SMILE start-up initiative.'],
 ];
 
