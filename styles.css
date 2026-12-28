@@ -188,3 +188,4 @@ summary{font-weight:600;color:var(--blue);cursor:pointer;min-height:28px}details
 @media(max-width:600px){.usp th,.usp td{padding:10px 4px}.usp thead th,.usp thead th:nth-child(2){font-size:12px;overflow-wrap:anywhere;hyphens:auto}.usp thead small{display:none!important}.usp{table-layout:fixed}.usp svg{width:22px;height:22px}}
 @media(max-width:600px){.usp thead th,.usp thead th:nth-child(2){font-size:11px;padding-inline:2px;overflow-wrap:normal;hyphens:none}.usp thead th:first-child{width:25%}}
 .law.ticks{margin-top:22px;max-width:95ch}.law li{padding-block:4px}
+.voices cite small{display:block;font-weight:400;font-size:14px;color:var(--mute)}
